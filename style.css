@@ -1,4 +1,72 @@
 header {
+    background-color: #1F2937;
     display: flex;
-    justify-content: space-between;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px 20px;
+    
+}
+
+.logo a{
+    font-size: 24px;
+    font-weight: bold;
+    font-family: Roboto, Geneva, Tahoma, sans-serif;
+    color: #F9FAF8;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 15px;
+}
+
+.nav-links a{
+    font-family: Roboto, Geneva, Tahoma, sans-serif;
+    font-size: 24px;
+    color: #F9FAF8;
+    text-decoration: none;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 60px;
+    background-color: #1F2937;
+}
+
+#main-heading {
+    font-family: Roboto, Geneva, Tahoma, sans-serif;
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
+
+#main-subtext {
+    color: #E5E7EB;
+    font-size: 18px;
+    font-family: Roboto, Geneva, Tahoma, sans-serif;
+}
+
+#hero-signup {
+    background-color: #3882F6;
+    color: #F9FAF8;
+    font-family: Roboto, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.hero-image img{
+    max-width: 30%;
+    height: auto;
+    border-radius: 8px;
 }
